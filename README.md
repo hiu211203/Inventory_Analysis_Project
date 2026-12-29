@@ -49,5 +49,3 @@ Reorder point review, demand forecast accuracy and a simulated cycle count, buil
 - Lead time is fixed for each SKU-warehouse pair, so supplier delivery reliability cannot be assessed.
 - The reorder point formula ignores lead time variability and uses one service factor (1.65) for all SKUs.
 
-## Credits
-The project idea follows the `supply-chain-inventory-analysis` project by Xypherpila223 on GitHub. The reorder point, forecast error and cycle count work here was added or redone.
