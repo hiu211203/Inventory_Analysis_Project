@@ -39,13 +39,5 @@ Reorder point review, demand forecast accuracy and a simulated cycle count, buil
 - Forecast WAPE is 11.87% and bias is 0.14%.
 - Simulated cycle count: 89.2% accuracy, 27 variance lines out of 250, variance value of about 1,777. WH_1 is lowest at 86%.
 
-## Recommendations
-- Review the 46 flagged pairs, starting with large gaps and long lead times.
-- Check possible overstock among the other pairs before lowering any reorder point.
-- Recount high-value variances and check transactions and locations before adjusting stock.
 
-## Limitations
-- The dataset is synthetic, and the cycle count results say nothing about real warehouse performance.
-- Lead time is fixed for each SKU-warehouse pair, so supplier delivery reliability cannot be assessed.
-- The reorder point formula ignores lead time variability and uses one service factor (1.65) for all SKUs.
 
